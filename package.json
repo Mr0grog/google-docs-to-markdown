@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.6.1",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "@wdio/browser-runner": "^10.1.0",
     "@wdio/cli": "^10.1.0",
     "@wdio/globals": "^10.1.0",
