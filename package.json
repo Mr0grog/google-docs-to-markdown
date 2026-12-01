@@ -90,5 +90,8 @@
   },
   "engines": {
     "node": ">=24.0.0"
+  },
+  "config": {
+    "detect_chromedriver_version": "true"
   }
 }
