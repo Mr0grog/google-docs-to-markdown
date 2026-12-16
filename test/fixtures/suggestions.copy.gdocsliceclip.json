@@ -18,7 +18,8 @@
             {
               "agc_cit": 0,
               "agc_id": "",
-              "agc_sid": ""
+              "agc_sid": "",
+              "agc_usr": false
             }
           ],
           "stsl_type": "agent_content"
@@ -514,6 +515,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -548,6 +554,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -651,6 +662,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -685,6 +701,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -1101,6 +1122,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1200,6 +1226,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1245,6 +1276,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
