@@ -18,7 +18,8 @@
             {
               "agc_cit": 0,
               "agc_id": "",
-              "agc_sid": ""
+              "agc_sid": "",
+              "agc_usr": false
             }
           ],
           "stsl_type": "agent_content"
@@ -509,6 +510,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -543,6 +549,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -554,87 +565,6 @@
                 "ts_va_i": false
               }
             },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            {
-              "ls_c": null,
-              "ls_id": null,
-              "ls_nest": 0,
-              "ls_ts": {
-                "ts_bd": false,
-                "ts_bd_i": false,
-                "ts_bgc2": {
-                  "clr_type": 0,
-                  "hclr_color": null
-                },
-                "ts_bgc2_i": false,
-                "ts_ff": "Arial",
-                "ts_ff_i": false,
-                "ts_fgc2": {
-                  "clr_type": 0,
-                  "hclr_color": "#000000"
-                },
-                "ts_fgc2_i": false,
-                "ts_fs": 11,
-                "ts_fs_i": false,
-                "ts_it": false,
-                "ts_it_i": false,
-                "ts_sc": false,
-                "ts_sc_i": false,
-                "ts_st": false,
-                "ts_st_i": false,
-                "ts_tw": 400,
-                "ts_un": false,
-                "ts_un_i": false,
-                "ts_va": "nor",
-                "ts_va_i": false
-              }
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
             null,
             null,
             null,
@@ -673,6 +603,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -684,40 +619,36 @@
                 "ts_va_i": false
               }
             },
-            {
-              "ls_c": null,
-              "ls_id": null,
-              "ls_nest": 0,
-              "ls_ts": {
-                "ts_bd": false,
-                "ts_bd_i": false,
-                "ts_bgc2": {
-                  "clr_type": 0,
-                  "hclr_color": null
-                },
-                "ts_bgc2_i": false,
-                "ts_ff": "Arial",
-                "ts_ff_i": false,
-                "ts_fgc2": {
-                  "clr_type": 0,
-                  "hclr_color": "#000000"
-                },
-                "ts_fgc2_i": false,
-                "ts_fs": 11,
-                "ts_fs_i": false,
-                "ts_it": false,
-                "ts_it_i": false,
-                "ts_sc": false,
-                "ts_sc_i": false,
-                "ts_st": false,
-                "ts_st_i": false,
-                "ts_tw": 400,
-                "ts_un": false,
-                "ts_un_i": false,
-                "ts_va": "nor",
-                "ts_va_i": false
-              }
-            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             null,
             null,
             null,
@@ -758,6 +689,106 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
+                "ts_sc": false,
+                "ts_sc_i": false,
+                "ts_st": false,
+                "ts_st_i": false,
+                "ts_tw": 400,
+                "ts_un": false,
+                "ts_un_i": false,
+                "ts_va": "nor",
+                "ts_va_i": false
+              }
+            },
+            {
+              "ls_c": null,
+              "ls_id": null,
+              "ls_nest": 0,
+              "ls_ts": {
+                "ts_bd": false,
+                "ts_bd_i": false,
+                "ts_bgc2": {
+                  "clr_type": 0,
+                  "hclr_color": null
+                },
+                "ts_bgc2_i": false,
+                "ts_ff": "Arial",
+                "ts_ff_i": false,
+                "ts_fgc2": {
+                  "clr_type": 0,
+                  "hclr_color": "#000000"
+                },
+                "ts_fgc2_i": false,
+                "ts_fs": 11,
+                "ts_fs_i": false,
+                "ts_it": false,
+                "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
+                "ts_sc": false,
+                "ts_sc_i": false,
+                "ts_st": false,
+                "ts_st_i": false,
+                "ts_tw": 400,
+                "ts_un": false,
+                "ts_un_i": false,
+                "ts_va": "nor",
+                "ts_va_i": false
+              }
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "ls_c": null,
+              "ls_id": null,
+              "ls_nest": 0,
+              "ls_ts": {
+                "ts_bd": false,
+                "ts_bd_i": false,
+                "ts_bgc2": {
+                  "clr_type": 0,
+                  "hclr_color": null
+                },
+                "ts_bgc2_i": false,
+                "ts_ff": "Arial",
+                "ts_ff_i": false,
+                "ts_fgc2": {
+                  "clr_type": 0,
+                  "hclr_color": "#000000"
+                },
+                "ts_fgc2_i": false,
+                "ts_fs": 11,
+                "ts_fs_i": false,
+                "ts_it": false,
+                "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -806,6 +837,11 @@
                 "ts_fs_i": false,
                 "ts_it": false,
                 "ts_it_i": false,
+                "ts_lsp": {
+                  "lsp_type": 0,
+                  "lspp_points": 0
+                },
+                "ts_lsp_i": false,
                 "ts_sc": false,
                 "ts_sc_i": false,
                 "ts_st": false,
@@ -1439,6 +1475,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1559,6 +1600,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1603,6 +1649,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1680,6 +1731,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
@@ -1726,6 +1782,11 @@
               "ts_fs_i": false,
               "ts_it": false,
               "ts_it_i": false,
+              "ts_lsp": {
+                "lsp_type": 0,
+                "lspp_points": 0
+              },
+              "ts_lsp_i": false,
               "ts_sc": false,
               "ts_sc_i": false,
               "ts_st": false,
