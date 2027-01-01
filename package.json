@@ -85,7 +85,7 @@
     "webdriverio": "^10.1.0",
     "webpack": "^5.87.0",
     "webpack-bundle-analyzer": "^5.0.1",
-    "webpack-cli": "^7.0.2",
+    "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.0.0"
   },
   "engines": {
