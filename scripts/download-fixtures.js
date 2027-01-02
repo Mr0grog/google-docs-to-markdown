@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import imghash from 'imghash';
+import { hashFile as hashImageFile } from 'imghash';
 import { setTimeout } from 'node:timers/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
@@ -363,7 +363,7 @@ async function cleanHtmlAssetUrls(html, fixturesPath) {
         throw new Error(`Unknown media type: "${contentType}"`);
       }
 
-      const hash = await imghash.hash(imageBytes);
+      const hash = await hashImageFile(imageBytes);
       const name = `${hash}.${extension}`;
       const imagePath = path.join(fixturesPath, 'images', name);
       const exists = await stat(imagePath).catch(() => false);
