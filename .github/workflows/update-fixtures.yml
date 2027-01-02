@@ -2,6 +2,8 @@ on:
   workflow_dispatch: {}
   schedule:
     - cron: '0 17 * * 2' # Noon Pacific on Tuesdays
+  # We run this on PRs to test that it hasn't broken, but do not commit.
+  pull_request: {}
 
 name: Update Fixtures From Google Docs
 
@@ -45,7 +47,7 @@ jobs:
           fi
 
       - name: Generate commit/PR token
-        if: ${{ steps.detect_updates.outputs.copy_fixtures_changed == 'true' }}
+        if: ${{ !github.event.pull_request && steps.detect_updates.outputs.copy_fixtures_changed == 'true' }}
         id: generate-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
@@ -53,7 +55,7 @@ jobs:
           private-key: ${{ secrets.FIXTURE_PR_APP_PRIVATE_KEY }}
 
       - name: Create PR
-        if: ${{ steps.detect_updates.outputs.copy_fixtures_changed == 'true' }}
+        if: ${{ !github.event.pull_request && steps.detect_updates.outputs.copy_fixtures_changed == 'true' }}
         uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           token: ${{ steps.generate-token.outputs.token }}
